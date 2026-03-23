@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test for cs2red</title>
+    <link rel="stylesheet" href="/test_style.css">
+</head>
+
+<body>
+    <span class="title">
+        <b>Тест на Младшего заместителя клана Shadow</b>
+    </span>
+
+    <div class="container">
+        <form action="/submit-answer" method="POST">
+            <div class="askBox">
+                <p>Кто является начальником всех замов и вторым лицом после Лидера?</p>
+                <div class="question">
+                    <input type="radio" value="q1-q1" name="q1" id="q1-q1">
+                    <label for="q1-q1">Любой игрок клана</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q1-q2" name="q1" id="q1-q2">
+                    <label for="q1-q2">Полночь</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q1-q3" name="q1" id="q1-q3">
+                    <label for="q1-q3"> Сайт cs2red.ru</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q1-q4" name="q1" id="q1-q4">
+                    <label for="q1-q4">Младший зам</label>
+                </div>
+            </div>
+
+            <div class="askBox">
+                <p>Какова норма набора для Мл. Зама?</p>
+                <div class="question">
+                    <input type="radio" value="q2-q1" name="q2" id="q2-q1">
+                    <label for="q2-q1">1 человек в неделю</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q2-q2" name="q2" id="q2-q2">
+                    <label for="q2-q2">5 человек в месяц</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q2-q3" name="q2" id="q2-q3">
+                    <label for="q2-q3">Минимум 1 человек в 3 недели</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q2-q4" name="q2" id="q2-q4">
+                    <label for="q2-q4">Набор не обязателен</label>
+                </div>
+            </div>
+
+            <div class="askBox">
+                <p>В каком случае за отсутствие набора не дадут выговор?</p>
+                <div class="question">
+                    <input type="radio" value="q3-q1" name="q3" id="q3-q1">
+                    <label for="q3-q1">Если лидер не заходил в игру</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q3-q2" name="q3" id="q3-q2">
+                    <label for="q3-q2">Если зам был занят в реальной жизни без предупреждения</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q3-q3" name="q3" id="q3-q3">
+                    <label for="q3-q3">Если зам забыл сделать скриншот</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q3-q4" name="q3" id="q3-q4">
+                    <label for="q3-q4">Если в клане неь свободных мест</label>
+                </div>
+            </div>
+
+            <div class="askBox">
+                <p>Что Мл. Зам может сделать, если увидел ругань в клане (по желанию)?</p>
+                <div class="question">
+                    <input type="radio" value="q4-q1" name="q4" id="q4-q1">
+                    <label for="q4-q1">Записать демку и отправить ее Гл. Заму</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q4-q2" name="q4" id="q4-q2">
+                    <label for="q4-q2">Сразу забанить всех участников</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q4-q3" name="q4" id="q4-q3">
+                    <label for="q4-q3">Начать ругаться в ответ, чтобы всех успокоить</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q4-q4" name="q4" id="q4-q4">
+                    <label for="q4-q4">Ничего не делать, это не его работа</p>
+                </div>
+            </div>
+
+            <div class="askBox">
+                <p> Какое наказание за первый пропущенный еженедельный отчет?</p>
+                <div class="question">
+                    <input type="radio" value="q5-q1" name="q5" id="q5-q1">
+                    <label for="q5-q1">Сразу снятие с должности</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q5-q2" name="q5" id="q5-q2">
+                    <label for="q5-q2">Устное предупреждение</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q5-q3" name="q5" id="q5-q3">
+                    <label for="q5-q3">1 выговор</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q5-q4" name="q5" id="q5-q4">
+                    <label for="q5-q4">Лишение отпуска на 1 год</label>
+                </div>
+            </div>
+
+            <div class="askBox">
+                <p>Сколько дней неактива на сайте cs2red.ru ведут к снятию без выговоров?</p>
+                <div class="question">
+                    <input type="radio" value="q6-q1" name="q6" id="q6-q1">
+                    <label for="q6-q1">2 дня</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q6-q2" name="q6" id="q6-q2">
+                    <label for="q6-q2">10 дней</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q6-q3" name="q6" id="q6-q3">
+                    <label for="q6-q3">5 дней</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q6-q4" name="q6" id="q6-q4">
+                    <label for="q6-q4">2 недели</label>
+                </div>
+            </div>
+
+            <div class="askBox">
+                <p>Кто должен лично одобрить тикет на отпуск?</p>
+                <div class="question">
+                    <input type="radio" value="q7-q1" name="q7" id="q7-q1">
+                    <label for="q7-q1">Полночь</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q7-q2" name="q7" id="q7-q2">
+                    <label for="q7-q2">Другой Мл. Зам</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q7-q3" name="q7" id="q7-q3">
+                    <label for="q7-q3">Сами игроки клана</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q7-q4" name="q7" id="q7-q4">
+                    <label for="q7-q4">Лидер</label>
+                </div>
+            </div>
+
+            <div class="askBox">
+                <p>Как часто можно брать отпуск?</p>
+                <div class="question">
+                    <input type="radio" value="q8-q1" name="q8" id="q8-q1">
+                    <label for="q8-q1">Раз в 2 месяца</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q8-q2" name="q8" id="q8-q2">
+                    <label for="q8-q2">Раз в 3 месяца</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q8-q3" name="q8" id="q8-q3">
+                    <label for="q8-q3">Каждый месяц</label>
+                </div>
+                <div class="question">
+                    <input type="radio" value="q8-q4" name="q8" id="q8-q4">
+                    <label for="q8-q4">Раз в полгода</label>
+                </div>
+            </div>
+
+
+            <div class="askBox">
+                <p>Лидер сказал «Наборы сегодня не проводить». К тебе просится твой лучший друг с крутой статистикой.
+                    Как ты поступишь и что тебе будет за нарушение приказа лидера?</p>
+
+                <textarea name="q9" placeholder="Введите ответ на вопрос" required></textarea>
+            </div>
+
+            <div class="askBox">
+                <p>На какой максимальный срок Мл. Зам может уйти в одобренный отпуск?</p>
+
+                <textarea name="q10" placeholder="Введите ответ на вопрос" required></textarea>
+            </div>
+
+            <div class="blank">
+                <span class="title">
+                    <em>Заполните весь бланк, чтобы мы смогли зарегистрировать вас</em>
+                </span>
+
+                <div class="field">
+                    <label for="discord">Discord:</label>
+                    <input type="text" id="discord" required name="discord" placeholder="Введите свой ник в Discord">
+                </div>
+                <div class="field">
+                    <label for="telegram">Telegramm:</label>
+                    <input type="text" id="telegram" required name="telegram" placeholder="Введите свой ник в Telegram">
+                </div>
+                <div class="field">
+                    <label for="link">Ссылка на профиль:</label>
+                    <input type="text" id="link" required name="link"
+                        placeholder="Вставьте ссылку на свой профиль в cs2red">
+                </div>
+            </div>
+
+            <div class="btnBlock">
+                <button type="submit" class="btn">Готово</button>
+            </div>
+        </form>
+    </div>
+
+</html>
