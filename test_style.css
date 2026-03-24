@@ -1,0 +1,155 @@
+.container {
+    margin: auto;
+    margin-top: 20px;
+    padding-top: 20px;
+    width: 70%;
+    min-width: 400px;
+    height: auto;
+    background-color: #FA8072;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+b {
+    font-size: 25px;
+}
+
+.blank {
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 90%;
+    height: auto;
+    border: 2px solid #C0C0C0;
+    border-radius: 20px;
+    background-color: #FFE4C4;
+    font-size: large;
+}
+
+em {
+    color: #800000;
+    margin: 10px 0px 10px 0px;
+}
+
+.field>input {
+    min-width: 300px;
+    width: 70%;
+    cursor: pointer;
+}
+
+.field {
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+.field label {
+    display: block;
+    cursor: pointer;
+}
+
+.btnBlock {
+    display: flex;
+    justify-content: center;
+}
+
+.askBox {
+    margin: auto;
+    margin-bottom: 20px;
+    width: 90%;
+    height: auto;
+    background-color: #FFE4C4;
+    border: 2px solid #C0C0C0;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.askBox>p {
+    color: #800000;
+}
+
+.question {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.question>label {
+    margin-left: 5px;
+}
+
+.btn {
+    width: 90%;
+    background-color: #32CD32;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+input {
+    cursor: pointer;
+}
+
+textarea {
+    min-width: 95%;
+    max-width: 95%;
+    min-height: 50px;
+    max-height: 50px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+textarea::placeholder {
+    font-size: 15px;
+}
+
+@media (min-width:1100px) {
+    .field>input {
+        min-width: 500px;
+        height: 20px;
+    }
+
+    .btn {
+        font-size: large;
+    }
+
+    .title>em {
+        font-size: x-large;
+    }
+
+    .field>label {
+        font-size: larger;
+    }
+
+    .field>input::placeholder {
+        font-size: 15px;
+    }
+
+    .blank {
+        height: 280px;
+    }
+
+    .askBox {
+        font-size: larger;
+    }
+
+    textarea::placeholder {
+        font-size: 18px;
+    }
+
+    textarea {
+        font-size: 18px;
+    }
+}
+
+@media (max-width:800px) {
+    .title>b {
+        font-size: 20px;
+    }
+}
